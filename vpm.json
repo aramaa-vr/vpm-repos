@@ -1389,6 +1389,30 @@
                         "com.vrchat.worlds": ">=3.10.5 <4.0.0"
                     },
                     "zipSHA256": "a2d2b0b8ad2c93f2692fb6bc9b517f7c87a9497353eec7bc8144dff5dc84a968"
+                },
+                "0.1.4-alpha.2": {
+                    "name": "jp.aramaa.player-carry-and-throw",
+                    "displayName": "だこちてギミック【ワールド版】",
+                    "version": "0.1.4-alpha.2",
+                    "unity": "2022.3",
+                    "license": "See LICENSE.md file",
+                    "description": "VRChat Worlds向けのプレイヤー抱っこ・投げギミック。",
+                    "author": {
+                        "name": "あらまあ",
+                        "email": "arasimaa.game@gmail.com"
+                    },
+                    "url": "https://github.com/aramaa-vr/player-carry-and-throw/releases/download/0.1.4-alpha.2/jp.aramaa.player-carry-and-throw-0.1.4-alpha.2.zip",
+                    "documentationUrl": "https://github.com/aramaa-vr/player-carry-and-throw/blob/master/README.md",
+                    "changelogUrl": "https://github.com/aramaa-vr/player-carry-and-throw/blob/master/CHANGELOG.md",
+                    "licensesUrl": "https://github.com/aramaa-vr/player-carry-and-throw/blob/master/LICENSE.md",
+                    "dependencies": {
+                        "com.unity.textmeshpro": "3.0.6",
+                        "com.unity.ugui": "1.0.0"
+                    },
+                    "vpmDependencies": {
+                        "com.vrchat.worlds": ">=3.10.5 <4.0.0"
+                    },
+                    "zipSHA256": "0093d27fd065aca9f21f738660c43c3f6608b83821c11a4fde7ab289177851e2"
                 }
             }
         }
